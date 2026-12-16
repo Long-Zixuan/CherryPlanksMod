@@ -68,7 +68,7 @@ public class Chunk {
                         else
                         {
                             //ERROR
-                            System.out.err("[LoongLy Cherry Plank Mod]Error:Undefine Tex id");
+                            System.err.println("[LoongLy Cherry Plank Mod]Error:Undefine Tex id");
                         }
                     }
                 }
