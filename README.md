@@ -6,7 +6,7 @@
 
 In the first version of Minecraft,There has only two block in the game. I add the cherry planks to the game in the mod,that you can use planks to build the building on the ground  
 
-This project just for fun.
+This project is just for fun and serves no practical purpose. Ha ha ha ha
 
 ![](./screenshot/img1.png)
 ## Build
