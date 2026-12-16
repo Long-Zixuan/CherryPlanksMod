@@ -1,0 +1,12 @@
+# ===== 构建产物 =====
+# 运行 compile.bat build 时生成的 .class 文件和打包出的 zip
+Project/build/
+
+# ===== 原始游戏字节码 =====
+# rd-132211 原版 .class 文件，仅作为编译时的 classpath 环境，不属于本项目源码
+#Project/env/
+
+# ===== 系统文件 =====
+Thumbs.db
+desktop.ini
+.DS_Store
