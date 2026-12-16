@@ -9,3 +9,9 @@ In the first version of Minecraft,There has only two block in the game. I add th
 This project just for fun.
 
 ![](./screenshot/img1.png)
+## Build
+```
+./compile.bat build
+```
+## Install
+Unzip the packed zip file, then open the game jar with a decompression software (such as 7zip or bandzip), and replace the game file with the file unzipped from the zip
