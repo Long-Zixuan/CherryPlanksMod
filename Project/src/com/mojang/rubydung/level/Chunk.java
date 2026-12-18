@@ -53,22 +53,21 @@ public class Chunk {
                         int tex = y != level.depth * 2 / 3 ? 1 : 0;
                         tex = y > level.depth * 2 / 3 ? 2 : tex; //显示樱花木板
                         tiles++;
-                        if (tex == 0) //我赌100块，notch这里把石头和草写反了
+                        switch(tex)
                         {
-                            Tile.rock.render(t, level, layer, x, y, z);
-                        } 
-                        else if(tex == 1)
-                        {
-                            Tile.grass.render(t, level, layer, x, y, z);
-                        }
-                        else if(tex == 2)
-                        {
-                            Tile.cherryPlanks.render(t, level, layer, x, y, z);
-                        }
-                        else
-                        {
-                            //ERROR
-                            System.err.println("[LoongLy Cherry Plank Mod]Error:Undefine Tex id");
+                            case 0://我赌100块，notch这里把石头和草写反了
+                                Tile.rock.render(t, level, layer, x, y, z);
+                                break;
+                            case 1:
+                                Tile.grass.render(t, level, layer, x, y, z);
+                                break;
+                            case 2:
+                                Tile.cherryPlanks.render(t, level, layer, x, y, z);
+                                break;
+                            default:
+                                //ERROR
+                                System.err.println("[LoongLy Cherry Plank Mod]Error:Undefine Tex id");
+                                break;
                         }
                     }
                 }
